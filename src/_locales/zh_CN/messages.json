@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "Tik2Text - AI 抖音 / TikTok 视频转文字助手"
+  },
+  "extDesc": {
+    "message": "AI 一键识别当前或选中的抖音、TikTok 公开视频链接并发送到 Tik2Text，自动标点转写文案并导出 TXT / SRT。"
+  },
+  "actionTitle": {
+    "message": "用 Tik2Text 转写当前视频"
+  },
+  "contextMenuPage": {
+    "message": "用 Tik2Text 转写当前视频"
+  },
+  "contextMenuLink": {
+    "message": "用 Tik2Text 转写该视频链接"
+  },
+  "popupSubtitle": {
+    "message": "一键发送视频链接到 tik2text.com"
+  },
+  "labelInput": {
+    "message": "抖音或 TikTok 视频链接 / 分享口令"
+  },
+  "inputPlaceholder": {
+    "message": "粘贴公开的抖音 / TikTok 视频链接或分享文本..."
+  },
+  "ctaTranscribe": {
+    "message": "发送到 Tik2Text 转写"
+  },
+  "ctaAudio": {
+    "message": "改用本地音频上传"
+  },
+  "statusDetectedTikTok": {
+    "message": "已识别当前标签页为 TikTok 链接"
+  },
+  "statusDetectedDouyin": {
+    "message": "已识别当前标签页为抖音链接"
+  },
+  "statusReadyPaste": {
+    "message": "打开抖音 / TikTok 视频页，或在下方粘贴分享链接"
+  },
+  "errorInvalidUrl": {
+    "message": "请输入有效的抖音或 TikTok 公开视频链接。"
+  },
+  "footerNote": {
+    "message": "免注册 · 每日 3 分钟免费额度"
+  }
+}
