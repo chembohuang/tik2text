@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tik2Text AI</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="card">
+      <header class="header">
+        <div class="brand">
+          <img src="icons/icon-48.png" alt="Tik2Text" class="logo-img" width="36" height="36" />
+          <div>
+            <div class="brand-row">
+              <span class="brand-name">Tik2Text</span>
+              <span class="badge-ai" data-i18n="brandBadge">AI 转写</span>
+            </div>
+            <p class="subtitle" data-i18n="popupSubtitle">AI 语音大模型 · 一键提取视频文案</p>
+          </div>
+        </div>
+        <button type="button" id="langToggle" class="lang-btn" title="切换语言">中文 / EN</button>
+      </header>
+
+      <div class="engine-bar">
+        <span class="engine-left">
+          <span class="pulse-dot"></span>
+          <span data-i18n="engineLabel">智能链接检测</span>
+        </span>
+        <span class="engine-chip" data-i18n="engineModel">Qwen3-ASR 引擎</span>
+      </div>
+
+      <div id="statusPill" class="status-pill" data-state="idle" role="status">
+        <span class="dot" aria-hidden="true"></span>
+        <span id="statusText" data-i18n="statusReadyPaste">打开抖音 / TikTok 视频页，或在下方粘贴口令</span>
+      </div>
+
+      <form id="handoffForm" class="form">
+        <label for="videoUrlInput" class="field-label" data-i18n="labelInput">抖音或 TikTok 视频链接 / 分享口令</label>
+        <textarea
+          id="videoUrlInput"
+          rows="3"
+          spellcheck="false"
+          autocomplete="off"
+          data-i18n-placeholder="inputPlaceholder"
+          placeholder="粘贴公开的抖音 / TikTok 视频链接或分享文本，AI 自动解析..."
+        ></textarea>
+        <p id="errorMsg" class="error-msg" hidden></p>
+
+        <div class="ai-chips">
+          <span class="ai-chip" data-i18n="chipPunctuation">✨ AI 自动标点</span>
+          <span class="ai-chip" data-i18n="chipSrt">⏱️ TXT / SRT 导出</span>
+          <span class="ai-chip" data-i18n="chipClean">🎯 口令智能提取</span>
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />
+          </svg>
+          <span id="submitLabel" data-i18n="ctaTranscribe">AI 一键提取文案</span>
+        </button>
+      </form>
+
+      <footer class="footer">
+        <span class="footer-note" data-i18n="footerNote">免注册 · 每日 3 分钟免费 AI 额度</span>
+        <button type="button" id="audioBtn" class="link-btn" data-i18n="ctaAudio">
+          本地音频 AI 转写 →
+        </button>
+      </footer>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
