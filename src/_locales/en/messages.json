@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "Tik2Text - AI TikTok & Douyin Video to Text"
+  },
+  "extDesc": {
+    "message": "Send any public TikTok or Douyin video link to Tik2Text AI in one click for clean punctuated transcripts and TXT/SRT export."
+  },
+  "actionTitle": {
+    "message": "Transcribe current video on Tik2Text"
+  },
+  "contextMenuPage": {
+    "message": "Transcribe this video on Tik2Text"
+  },
+  "contextMenuLink": {
+    "message": "Transcribe linked video on Tik2Text"
+  },
+  "popupSubtitle": {
+    "message": "One-click link handoff to tik2text.com"
+  },
+  "labelInput": {
+    "message": "TikTok or Douyin video link"
+  },
+  "inputPlaceholder": {
+    "message": "Paste a public TikTok or Douyin link or share text..."
+  },
+  "ctaTranscribe": {
+    "message": "Open in Tik2Text"
+  },
+  "ctaAudio": {
+    "message": "Upload local audio instead"
+  },
+  "statusDetectedTikTok": {
+    "message": "TikTok link detected from active tab"
+  },
+  "statusDetectedDouyin": {
+    "message": "Douyin link detected from active tab"
+  },
+  "statusReadyPaste": {
+    "message": "Open a TikTok/Douyin video or paste a share link below"
+  },
+  "errorInvalidUrl": {
+    "message": "Please enter a valid public TikTok or Douyin video link."
+  },
+  "footerNote": {
+    "message": "No sign-up · 3 free min/day"
+  }
+}
